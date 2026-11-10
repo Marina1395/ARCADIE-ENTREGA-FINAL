@@ -1,0 +1,30 @@
+/* ===== ESTILOS GENERALES DE LA APLICACIÓN ===== */
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  width: 100%;
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+  width: 100%;
+  min-width: 320px;
+  min-height: 100vh;
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #f5f7fa;
+  color: #1f2933;
+
+  /* Permite desplazarse verticalmente cuando el contenido
+     es más alto que la pantalla */
+  overflow-x: hidden;
+  overflow-y: auto;
+}
+
+#root {
+  width: 100%;
+  min-height: 100vh;
+}

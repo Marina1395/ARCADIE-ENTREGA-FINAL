@@ -1,0 +1,578 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Propuesta de alianza - Formación bonificada para [NOMBRE]</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+      line-height: 1.6;
+      color: #333;
+      background-color: #f9f9f9;
+      padding: 20px;
+    }
+
+    .container {
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 40px;
+      background-color: #fff;
+      border-radius: 8px;
+      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    }
+
+    h1 {
+      margin-bottom: 10px;
+      padding-bottom: 15px;
+      color: #1a5490;
+      font-size: 28px;
+      border-bottom: 3px solid #1a5490;
+    }
+
+    h2 {
+      margin-top: 35px;
+      margin-bottom: 20px;
+      padding-left: 15px;
+      color: #1a5490;
+      font-size: 20px;
+      border-left: 4px solid #1a5490;
+    }
+
+    h3 {
+      margin-top: 20px;
+      margin-bottom: 10px;
+      color: #2d3e50;
+      font-size: 16px;
+      font-weight: 600;
+    }
+
+    p {
+      margin-bottom: 15px;
+      text-align: justify;
+    }
+
+    strong {
+      color: #1a5490;
+    }
+
+    .intro,
+    .cta-section {
+      padding: 20px;
+      background-color: #f0f4f8;
+      border-radius: 6px;
+    }
+
+    .intro {
+      margin-bottom: 30px;
+      border-left: 4px solid #1a5490;
+    }
+
+    .cta-section {
+      margin: 30px 0;
+      padding: 25px;
+      border-left: 4px solid #4caf50;
+    }
+
+    .cta-section h3 {
+      margin-top: 0;
+    }
+
+    .hr {
+      height: 2px;
+      margin: 40px 0;
+      background: linear-gradient(to right, #1a5490, transparent);
+      border: none;
+    }
+
+    table {
+      width: 100%;
+      margin: 25px 0;
+      overflow: hidden;
+      background-color: #fff;
+      border-collapse: collapse;
+      border-radius: 6px;
+      box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+    }
+
+    th {
+      padding: 15px;
+      color: #fff;
+      text-align: left;
+      font-weight: 600;
+      background-color: #1a5490;
+    }
+
+    td {
+      padding: 15px;
+      border-bottom: 1px solid #e0e0e0;
+    }
+
+    tr:last-child td {
+      border-bottom: none;
+    }
+
+    tr:hover {
+      background-color: #f5f5f5;
+    }
+
+    .solution-item {
+      margin-bottom: 20px;
+      padding: 20px;
+      background-color: #f9f9f9;
+      border-left: 4px solid #4caf50;
+      border-radius: 6px;
+    }
+
+    .solution-item strong {
+      display: block;
+      margin-bottom: 8px;
+      font-size: 16px;
+    }
+
+    .solution-number {
+      display: inline-block;
+      width: 40px;
+      height: 40px;
+      margin-right: 10px;
+      color: #fff;
+      text-align: center;
+      line-height: 40px;
+      font-size: 14px;
+      font-weight: bold;
+      background-color: #1a5490;
+      border-radius: 50%;
+    }
+
+    .benefits-list {
+      margin: 20px 0;
+      list-style: none;
+    }
+
+    .benefits-list li {
+      position: relative;
+      margin-bottom: 10px;
+      padding: 12px 0 12px 30px;
+    }
+
+    .benefits-list li::before {
+      position: absolute;
+      left: 0;
+      color: #4caf50;
+      content: "✓";
+      font-size: 18px;
+      font-weight: bold;
+    }
+
+    .contact-section {
+      margin-bottom: 30px;
+      padding: 20px;
+      text-align: center;
+      background-color: #f9f9f9;
+      border-radius: 8px;
+    }
+
+    .contact-section p {
+      margin-bottom: 20px;
+      font-size: 14px;
+      text-align: center;
+    }
+
+    .buttons-container {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 12px;
+      margin-bottom: 20px;
+    }
+
+    .btn {
+      display: inline-block;
+      flex: 1;
+      min-width: 150px;
+      max-width: 250px;
+      padding: 12px 24px;
+      text-align: center;
+      text-decoration: none;
+      font-size: 14px;
+      font-weight: 700;
+      border: none;
+      border-radius: 24px;
+      cursor: pointer;
+      transition: all 0.3s ease;
+    }
+
+    .btn-primary {
+      color: #fff;
+      background-color: #0b2a5b;
+      border: 2px solid #0b2a5b;
+    }
+
+    .btn-primary:hover {
+      color: #0b2a5b;
+      background-color: #fff;
+    }
+
+    .btn-whatsapp,
+    .btn-call {
+      color: #fff;
+      background-color: #25d366;
+    }
+
+    .btn-whatsapp:hover,
+    .btn-call:hover {
+      background-color: #1eaa54;
+    }
+
+    .flyers-container {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 16px;
+      margin-top: 30px;
+    }
+
+    .flyer {
+      flex: 1;
+      min-width: 140px;
+      text-align: center;
+    }
+
+    .flyer img {
+      max-width: 100%;
+      height: auto;
+      border-radius: 8px;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+      transition: transform 0.3s ease;
+    }
+
+    .flyer a:hover img {
+      transform: scale(1.05);
+    }
+
+    .unsubscribe-section {
+      margin-top: 30px;
+      padding-top: 20px;
+      text-align: center;
+      font-size: 13px;
+      border-top: 1px solid #e0e0e0;
+    }
+
+    .unsubscribe-section p {
+      margin-bottom: 15px;
+      text-align: center;
+    }
+
+    .btn-unsubscribe {
+      display: inline-block;
+      padding: 12px 20px;
+      color: #fff;
+      text-decoration: none;
+      font-size: 14px;
+      background-color: #1f4e79;
+      border-radius: 5px;
+      transition: background-color 0.3s ease;
+    }
+
+    .btn-unsubscribe:hover {
+      background-color: #0f2d47;
+    }
+
+    .footer {
+      margin-top: 40px;
+      padding-top: 20px;
+      color: #666;
+      text-align: center;
+      font-size: 14px;
+      border-top: 1px solid #e0e0e0;
+    }
+
+    @media (max-width: 768px) {
+      .container {
+        padding: 20px;
+      }
+
+      h1 {
+        font-size: 24px;
+      }
+
+      h2 {
+        font-size: 18px;
+      }
+
+      table {
+        font-size: 14px;
+      }
+
+      th,
+      td {
+        padding: 10px;
+      }
+    }
+
+    @media (max-width: 500px) {
+      .buttons-container,
+      .flyers-container {
+        flex-direction: column;
+      }
+
+      .btn {
+        max-width: 100%;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <main class="container">
+    <h1>Propuesta de alianza: Formación bonificada sin carga administrativa</h1>
+
+    <section class="intro">
+      <p><strong>Estimado equipo de [NOMBRE]</strong></p>
+      <p>
+        Os contactamos desde Arcadie College. Desde hace años ayudamos a personas y equipos a aprender y crecer a través de la formación. Gracias por dedicarnos unos minutos, esperamos que la siguiente información sea de vuestro interés.
+      </p>
+      <p>
+        Nos dirigimos a vosotros con una valiosa oportunidad formativa para vuestro
+        personal: <strong>un programa integral de formación bonificada sin
+        gestión burocrática</strong>.
+      </p>
+    </section>
+
+    <hr class="hr">
+
+    <section>
+      <h2>El problema que resolvemos</h2>
+      <p>
+        En España, muchas empresas pierden anualmente su crédito de formación por desconocimiento, falta de tiempo y carga administrativa ante FUNDAE.
+      </p>
+
+      <p>
+        Cuando los equipos no alcanzan el rendimiento esperado, frecuentemente el origen está en carencias de organización, liderazgo, competencias digitales o procedimientos claros.
+      </p>
+
+      <p>
+        Nuestro objetivo es ofrecer formación 100% bonificable por FUNDAE, totalmente personalizada según los protocolos y realidades de cada empresa, disponible en modalidad presencial, videoconferencia o e-learning.
+      </p>
+
+      <p>
+        En Arcadie College diseñamos soluciones formativas personalizadas que se adapten a los procesos, herramientas y realidades específicas de tu empresa.
+      </p>
+    </section>
+
+    <hr class="hr">
+
+    <section>
+      <h2>¿Qué podemos ofreceros?</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Beneficio</th>
+            <th>Detalle</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>SUBVENCIÓN DE HASTA EL 100%</strong></td>
+            <td>Formación bonificada hasta el 100 % a través de cuotas de Seguridad Social</td>
+          </tr>
+          <tr>
+            <td><strong>SIN BUROCRACIA</strong></td>
+            <td>Nos encargamos de toda la gestión administrativa ante FUNDAE</td>
+          </tr>
+          <tr>
+            <td><strong>PLANES DE CALIDAD Y PERSONALIZADOS</strong></td>
+            <td>
+              Cursos de idiomas, liderazgo, soft skills, cumplimiento normativo,
+              competencias digitales e IA, adaptados a cada empresa
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <hr class="hr">
+
+    <section>
+      <h2>6 soluciones de formación que ofrecemos</h2>
+
+      <article class="solution-item">
+        <span class="solution-number">01</span>
+        <strong>Idiomas</strong>
+        <p>
+          Generales, certificados oficiales y por sectores (Real Estate,
+          logística, hostelería, turismo). Soluciona contratos perdidos por
+          barreras de comunicación y titulaciones no acreditadas. Somos centro examinador de Anglia, Cambridge,Oxford y Lingua Skill.
+        </p>
+      </article>
+
+      <article class="solution-item">
+        <span class="solution-number">02</span>
+        <strong>Cumplimiento normativo</strong>
+        <p>
+          Formación en acoso, igualdad, sesgos y LGTBI. Evita sanciones y
+          garantiza cumplimiento legal.
+        </p>
+      </article>
+
+      <article class="solution-item">
+        <span class="solution-number">03</span>
+        <strong>Liderazgo</strong>
+        <p>
+          Capacitación en dirección de personas para managers y mandos
+          intermedios, incluyendo gestión de equipos híbridos.
+        </p>
+      </article>
+
+      <article class="solution-item">
+        <span class="solution-number">04</span>
+        <strong>Soft skills</strong>
+        <p>
+          Inteligencia emocional, comunicación asertiva, gestión del tiempo y
+          mindfulness para resolver tensiones internas y mejorar la
+          productividad.
+        </p>
+      </article>
+
+      <article class="solution-item">
+        <span class="solution-number">05</span>
+        <strong>Gestión comercial y experiencia de cliente</strong>
+        <p>
+          Técnicas de venta, omnicanalidad y fidelización para equipos
+          comerciales y atención al cliente.
+        </p>
+      </article>
+
+      <article class="solution-item">
+        <span class="solution-number">06</span>
+        <strong>Competencias digitales e IA</strong>
+        <p>
+          Excel, Power BI, Microsoft 365, IA aplicada y ciberseguridad para
+          aumentar la productividad eliminando tareas mecánicas.
+        </p>
+      </article>
+    </section>
+
+    <hr class="hr">
+
+    <section>
+      <h2>¿Qué podéis ganar con esta alianza?</h2>
+      <ul class="benefits-list">
+        <li>
+          <strong>Formación de calidad:</strong> sin coste administrativo adicional, ya que nosotros nos encargamos prácticamente, de todo
+        </li>
+        <li>
+          <strong>Incremento de satisfacción para los empleados:</strong> los cursos formativos ofrecidos a la plantilla incrementa el grado de satisfacción de los mismos.
+        </li>
+        <li>
+          <strong>Mayor competitividad de la plantilla, sin que esto implique una gestión elevada a la empresa. Prácticamente, es formación subvencionada (hasta el 100%), personalizada y llave en mano.</strong>
+        </li>
+      </ul>
+    </section>
+
+    <hr class="hr">
+
+    <section>
+      <h2>Os recomendamos que os animéis. Estos serían los próximos pasos</h2>
+      <div class="cta-section">
+        <p>
+          Realizamos <strong>de forma gratuita y sin compromiso</strong> una
+          auditoría del crédito formativo disponible para cada uno de vuestros clientes.
+        </p>
+
+        <h3>Os invitamos a:</h3>
+        <ul class="benefits-list">
+          <li>Solicitar una videollamada de presentación</li>
+          <li>Consultar nuestro catálogo completo de cursos</li>
+          <li>Responder directamente a este correo</li>
+        </ul>
+
+        <p>
+          El mundo cambia rápidamente. Mantenerse y crecer, cuesta esfuerzo. Creemos que la formación puede marcar una diferencia real en los equipos. Por eso, nos implicamos de principio a fin: gestión de fondos FUNDAE, preparación e impartición de cursos a medida.
+        </p>
+        <p><strong>Gracias de antemano por vuestro tiempo.</strong></p>
+      </div>
+    </section>
+
+    <hr class="hr">
+
+    <section class="contact-section">
+      <p>¿Tienes dudas? Contacta con nosotros ahora mismo</p>
+
+      <div class="buttons-container">
+        <a
+          href="https://drive.google.com/file/d/1psvmWF4GNhjH_NFDUslRc2iOIbjuaUQE/view?usp=sharing"
+          class="btn btn-primary"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          📄 Consulta nuestro catálogo
+        </a>
+
+        <a href="tel:+34611862268" class="btn btn-call">
+          ☎️ Solicita una videollamada
+        </a>
+
+        <a
+          href="https://wa.me/34611862268?text=Programa%20Fundae%20Colaboradores"
+          class="btn btn-whatsapp"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          💬 Contactar por WhatsApp
+        </a>
+      </div>
+    </section>
+
+    <section class="flyers-container" aria-label="Folletos informativos">
+      <div class="flyer">
+        <a
+          href="https://drive.google.com/file/d/1taTqjEgfoqD-NRG2VXFsQMErVxMBuBfo/view"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          <img
+            src="https://lh3.googleusercontent.com/d/1taTqjEgfoqD-NRG2VXFsQMErVxMBuBfo=w366"
+            width="146"
+            height="207"
+            alt="Flyer: Formación que transforma tu equipo"
+          >
+        </a>
+      </div>
+
+      <div class="flyer">
+        <a
+          href="https://drive.google.com/file/d/1PNicUg98S_PVDEOJrnxIEcByJCGUTN3q/view?usp=sharing"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          <img
+            src="https://lh3.googleusercontent.com/d/1PNicUg98S_PVDEOJrnxIEcByJCGUTN3q=w366"
+            width="146"
+            height="207"
+            alt="Flyer: Formación en idiomas 100% bonificada"
+          >
+        </a>
+      </div>
+    </section>
+
+    <footer class="unsubscribe-section">
+      <p>Si no deseas recibir más comunicaciones de Arcadie College, puedes solicitar tu baja.</p>
+      <a
+        href="mailto:fundae@arcadiecollege.com?subject=Solicitud%20de%20baja"
+        class="btn-unsubscribe"
+      >
+        Solicitar baja
+      </a>
+    </footer>
+  </main>
+</body>
+</html>
